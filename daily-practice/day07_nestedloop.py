@@ -30,7 +30,7 @@ for i in range(1,6):
 
 for i in range(1,6):                 # Increasing number triangle (controls rows)
     for j in range(1 , i+1):         # Prints numbers from 1 to i
-        print( j , end=" ")           # Print column number (j)
+        print(j , end=" ")           # Print column number (j)
     print()                          # Move to next row
 
 for i in range(5,0,-1):              # Decreasing number triangle (rows from 5 to 1)
