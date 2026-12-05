@@ -1,5 +1,5 @@
 #basic list and loops code 
-numbers = [1,2,3,4,5,6,7]              #creates a list 
+numbers = []              #creates a list 
 for i in range(5):
     num = int(input("Enter number: "))
     numbers.append(num)  #adds to the last position 
