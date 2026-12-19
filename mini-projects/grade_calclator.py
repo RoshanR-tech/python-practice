@@ -7,6 +7,7 @@ while True:
 
     if marks == -1:
         break
+        print("Invalid entry")
 
     if marks < 0 or marks > 100:    #limit
         print("Invalid marks")
