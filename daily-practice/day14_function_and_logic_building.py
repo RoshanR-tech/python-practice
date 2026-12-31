@@ -4,12 +4,12 @@ n = int(input("Enter a numer : "))
 def is_even(n):
     if n%2==0 :
         print("Yes it is Even")
-        return True                    #binary functions 
+        return True                    #binary functions (True or False) 
     else :
         print("Yes it is Odd")
         return False
 result = is_even(n)
-print(result)
+print(result)                    
 
 def is_positive(n):
     if n > 0 :
